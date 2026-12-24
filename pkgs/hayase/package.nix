@@ -4,10 +4,10 @@
   fetchurl,
 }: let
   pname = "hayase";
-  version = "6.4.86";
+  version = "6.5.12";
   src = fetchurl {
     url = "https://api.hayase.watch/files/linux-hayase-${version}-linux.AppImage";
-    hash = "sha256-Qdi5NO8G8JLUFNDJoCvnM/zZsDlEPn3/GnKAoAosG+0=";
+    hash = "sha256-fL9XoPwcb76/tJXhyU48eRnC0fzLhUkK/aX3+oiFWWE=";
   };
 
   appimageContents = appimageTools.extractType2 {inherit pname version src;};
